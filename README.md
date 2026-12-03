@@ -4,7 +4,7 @@
 
 I'm a graphic and motion designer in Kampala. I design posters, brand identities, campaigns and motion graphics that make people stop scrolling, and I build a lot of them in code.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jonathans-portfolio.github.io-15803d?style=for-the-badge&labelColor=0b0b0c)](https://jonathans-portfolio.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jonathans--portfolio.github.io-15803d?style=for-the-badge&labelColor=0b0b0c)](https://jonathans-portfolio.github.io)
 [![Email](https://img.shields.io/badge/Email-Say%20hi-15803d?style=for-the-badge&labelColor=0b0b0c)](mailto:jonathanssewagudde@gmail.com)
 
 ### What I do
