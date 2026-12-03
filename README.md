@@ -1,10 +1,10 @@
-<a href="https://jonathanssewagudde.github.io"><img src="assets/banner.svg" alt="Jonathan Ssewagudde, graphic and motion designer" width="100%"></a>
+<a href="https://jonathans-portfolio.github.io"><img src="assets/banner.svg" alt="Jonathan Ssewagudde, graphic and motion designer" width="100%"></a>
 
 ### Hi, I'm Jonathan
 
 I'm a graphic and motion designer in Kampala. I design posters, brand identities, campaigns and motion graphics that make people stop scrolling, and I build a lot of them in code.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jonathanssewagudde.github.io-15803d?style=for-the-badge&labelColor=0b0b0c)](https://jonathanssewagudde.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jonathans-portfolio.github.io-15803d?style=for-the-badge&labelColor=0b0b0c)](https://jonathans-portfolio.github.io)
 [![Email](https://img.shields.io/badge/Email-Say%20hi-15803d?style=for-the-badge&labelColor=0b0b0c)](mailto:jonathanssewagudde@gmail.com)
 
 ### What I do
@@ -18,13 +18,13 @@ I'm a graphic and motion designer in Kampala. I design posters, brand identities
 
 | Project | What it is |
 | --- | --- |
-| [Tension](https://jonathanssewagudde.github.io/posters/#tension) | Typography poster where every letter hangs on strings at a different tension |
-| [Liquid Signal](https://jonathanssewagudde.github.io/work/liquid-signal/) | Liquid type driven by a shader |
-| [Specimen in Motion](https://jonathanssewagudde.github.io/work/specimen-in-motion/) | Kinetic specimen of a variable font |
-| [Seven Hills, One Stride](https://jonathanssewagudde.github.io/work/seven-hills-one-stride/) | Cinematic running campaign |
-| [Elgon Altitude](https://jonathanssewagudde.github.io/work/elgon-altitude/) | Coffee roaster identity drawn from the farm's elevation contour |
+| [Tension](https://jonathans-portfolio.github.io/posters/#tension) | Typography poster where every letter hangs on strings at a different tension |
+| [Liquid Signal](https://jonathans-portfolio.github.io/work/liquid-signal/) | Liquid type driven by a shader |
+| [Specimen in Motion](https://jonathans-portfolio.github.io/work/specimen-in-motion/) | Kinetic specimen of a variable font |
+| [Seven Hills, One Stride](https://jonathans-portfolio.github.io/work/seven-hills-one-stride/) | Cinematic running campaign |
+| [Elgon Altitude](https://jonathans-portfolio.github.io/work/elgon-altitude/) | Coffee roaster identity drawn from the farm's elevation contour |
 
-These are self-initiated concept projects, not client commissions. All 29 are on [the portfolio](https://jonathanssewagudde.github.io/work/).
+These are self-initiated concept projects, not client commissions. All 29 are on [the portfolio](https://jonathans-portfolio.github.io/work/).
 
 ### Experience
 
@@ -42,4 +42,4 @@ These are self-initiated concept projects, not client commissions. All 29 are on
 ![GSAP](https://img.shields.io/badge/GSAP-0b0b0c?style=flat-square&logo=greensock&logoColor=4ade80)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0b0b0c?style=flat-square&logo=typescript&logoColor=4ade80)
 
-Got a project? [Email me](mailto:jonathanssewagudde@gmail.com) or see more at [jonathanssewagudde.github.io](https://jonathanssewagudde.github.io).
+Got a project? [Email me](mailto:jonathanssewagudde@gmail.com) or see more at [jonathans-portfolio.github.io](https://jonathans-portfolio.github.io).
